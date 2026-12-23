@@ -1,0 +1,6 @@
+name=input("enter name")
+age=input("enter a age")
+address=input("enter a address")
+print(name)
+print(age)
+print(address)
